@@ -1,127 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prince Kumar Varshney | Student Portfolio</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
-        .gradient-text { background: linear-gradient(to right, #60a5fa, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .card-hover:hover { transform: translateY(-10px); transition: 0.3s; box-shadow: 0 20px 25px -5px rgba(59, 130, 246, 0.1); }
-        .glow-border { border: 1px solid rgba(59, 130, 246, 0.5); box-shadow: 0 0 15px rgba(59, 130, 246, 0.2); }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Prince Kumar Varshney — Data Analyst portfolio showcasing SQL, Power BI, Excel and Python projects." />
+  <title>Prince Kumar Varshney | Data Analyst</title>
+  <style>
+    :root{--bg:#080d18;--panel:#101a2b;--panel2:#0c1524;--text:#edf3ff;--muted:#a4b2c8;--blue:#67a8ff;--cyan:#66e0d2;--line:rgba(160,190,230,.15)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#172b4b 0,transparent 35%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}.nav{position:sticky;top:0;z-index:5;background:rgba(8,13,24,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .navin{height:70px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:800;letter-spacing:.3px}.logo span{color:var(--cyan)}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--cyan)}
+    .hero{padding:105px 0 80px;display:grid;grid-template-columns:1.5fr .8fr;gap:50px;align-items:center}.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(42px,6vw,68px);line-height:1.08;margin:15px 0 18px;letter-spacing:-2px}.gradient{background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:18px;color:var(--muted);max-width:650px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{padding:12px 19px;border-radius:10px;font-weight:700;font-size:14px;border:1px solid var(--line);display:inline-flex;align-items:center;gap:8px}.primary{background:linear-gradient(100deg,#397fe0,#27b8b0);color:#06101c;border:0}.btn:hover{transform:translateY(-2px)}
+    .profilebox{border:1px solid var(--line);background:linear-gradient(145deg,rgba(24,42,68,.9),rgba(12,21,36,.9));padding:28px;border-radius:22px;box-shadow:0 25px 70px #0005}.initials{width:82px;height:82px;border-radius:22px;background:linear-gradient(135deg,#438bea,#4ed4c6);display:grid;place-items:center;color:#06101c;font-size:30px;font-weight:900;margin-bottom:18px}.profilebox h3{margin:0 0 5px}.profilebox p{color:var(--muted);margin:0}.quick{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}.quick div{background:#ffffff08;border:1px solid var(--line);padding:12px;border-radius:12px}.quick strong{display:block;font-size:18px}.quick small{color:var(--muted)}
+    section{padding:65px 0}.sectionhead{margin-bottom:28px}.sectionhead h2{font-size:30px;margin:0 0 6px}.sectionhead p{margin:0;color:var(--muted)}.about{max-width:850px;color:var(--muted);font-size:17px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:linear-gradient(145deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:17px;padding:23px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#5b9fe866}.tag{display:inline-block;color:var(--cyan);background:#66e0d210;border:1px solid #66e0d225;padding:4px 9px;border-radius:30px;font-size:11px;font-weight:700;margin:0 5px 7px 0}.card h3{margin:8px 0;font-size:20px}.card p{color:var(--muted);margin:8px 0 16px}.card ul{padding-left:19px;color:var(--muted);margin:10px 0 18px}.card li{margin:5px 0}.cardlink{color:var(--blue);font-weight:700;font-size:14px}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill{padding:19px;background:#ffffff07;border:1px solid var(--line);border-radius:14px}.skill h3{font-size:16px;margin:0 0 8px}.skill p{margin:0;color:var(--muted);font-size:14px}
+    .timeline{border-left:2px solid #4b91d7;padding-left:22px;margin-left:8px}.timelineitem{margin:0 0 27px}.timelineitem h3{margin:0}.timelineitem .meta{color:var(--cyan);font-size:13px}.timelineitem p{color:var(--muted);margin:6px 0}
+    .edu{display:grid;grid-template-columns:1fr 1fr;gap:15px}.footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}.footerin{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:75px 0 50px}.profilebox{max-width:430px}.navlinks{gap:12px;font-size:12px}.grid,.skills,.edu{grid-template-columns:1fr}.navin{height:auto;min-height:65px;align-items:flex-start;padding:15px 0;gap:12px;flex-direction:column}.navlinks{flex-wrap:wrap}}
+  </style>
 </head>
-<body class="bg-[#0b0f1a] text-gray-200 font-sans leading-relaxed">
+<body>
+<header class="nav"><div class="wrap navin">
+  <a class="logo" href="#home">PRINCE<span>.</span></a>
+  <nav class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Data Analyst · Business Intelligence</div>
+      <h1>Hi, I'm Prince<br/><span class="gradient">Kumar Varshney.</span></h1>
+      <p class="lead">Computer Science (Data Science) student graduating in 2027, focused on turning raw data into clear business insights through SQL, Power BI, Excel and Python.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore Projects ↗</a>
+        <a class="btn" href="mailto:varshneyprince880@gmail.com">Contact Me</a>
+        <a class="btn" href="Prince_Kumar_Varshney_Data_Analyst.pdf" target="_blank">View Resume ↓</a>
+      </div>
+    </div>
+    <aside class="profilebox">
+      <div class="initials">PKV</div>
+      <h3>Data Analyst in Progress</h3><p>JSS Academy of Technical Education, Noida</p>
+      <div class="quick">
+        <div><strong>2027</strong><small>Graduation</small></div>
+        <div><strong>8.19/10</strong><small>SGPA</small></div>
+        <div><strong>SQL</strong><small>Data querying</small></div>
+        <div><strong>Power BI</strong><small>Dashboards</small></div>
+      </div>
+    </aside>
+  </div>
 
-    <header class="min-h-screen flex flex-col justify-center items-center text-center p-6 bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-blue-900/20 via-black to-black">
-        <div class="mb-6 p-1 rounded-full bg-gradient-to-r from-blue-500 to-purple-500">
-           <img src="profile1.jpeg" alt="Prince Kumar Varshney" class="w-48 h-48 rounded-full border-4 border-black object-cover object-top">
-        </div>
-        <h1 class="text-6xl font-extrabold mb-4 gradient-text">Prince Kumar Varshney</h1>
-        <p class="text-2xl text-blue-400 font-medium mb-2 uppercase tracking-widest">Aspiring Data Scientist & ML Engineer</p>
-        <p class="text-lg text-gray-400 max-w-2xl mb-8">3rd year B.Tech student at JSS Noida. Focused on solving real-world problems through Data Science and Algorithmic excellence.</p>
-        <div class="flex gap-6">
-            <a href="https://www.linkedin.com/in/prince-varshney-2a100b2a3/" target="_blank" class="bg-gray-800 p-4 rounded-full hover:bg-[#0077b5] transition shadow-lg text-white" title="LinkedIn">
-        <i class="fab fa-linkedin-in text-2xl"></i>
-    </a>
-            <a href="https://github.com/princev18" target="_blank" class="bg-gray-800 p-4 rounded-full hover:bg-blue-600 transition shadow-lg"><i class="fab fa-github text-2xl"></i></a>
-            <a href="mailto:varshneyprince880@gmail.com" class="bg-gray-800 p-4 rounded-full hover:bg-blue-600 transition shadow-lg"><i class="fas fa-envelope text-2xl"></i></a>
-        </div>
-    </header>
+  <section id="about"><div class="wrap">
+    <div class="sectionhead"><div class="eyebrow">Introduction</div><h2>About Me</h2></div>
+    <p class="about">I am a B.Tech student specializing in Computer Science and Engineering (Data Science) at JSS Academy of Technical Education, Noida. I enjoy working with data to understand customer behaviour, track business performance and communicate findings through dashboards and reports. My hands-on work includes SQL analysis, Power BI reporting, Excel automation and Python-based machine learning analysis.</p>
+  </div></section>
 
-    <section class="py-12 bg-[#111827] border-y border-gray-800">
-        <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 px-6">
-            <div class="text-center p-6 rounded-xl bg-gray-900 border border-gray-800 glow-border">
-                <p class="text-5xl font-black text-blue-500 mb-1">100+</p>
-                <p class="text-gray-400 text-xs uppercase tracking-tighter">DSA Problems Solved</p>
-            </div>
-            <div class="text-center p-6 rounded-xl bg-gray-900 border border-gray-800">
-                <p class="text-5xl font-black text-purple-500 mb-1">02</p>
-                <p class="text-gray-400 text-xs uppercase tracking-tighter">ML Projects</p>
-            </div>
-            <div class="text-center p-6 rounded-xl bg-gray-900 border border-gray-800">
-                <p class="text-2xl font-bold text-green-500 mb-1">JSS NOIDA</p>
-                <p class="text-gray-400 text-xs uppercase tracking-tighter">B.Tech (Data Science)</p>
-            </div>
-            <div class="text-center p-6 rounded-xl bg-gray-900 border border-gray-800">
-                <p class="text-xl font-bold text-yellow-500 mb-1 uppercase">MG Polytechnic</p>
-                <p class="text-gray-400 text-xs uppercase tracking-tighter">Hathras Foundation</p>
-            </div>
-        </div>
-    </section>
+  <section id="experience"><div class="wrap">
+    <div class="sectionhead"><div class="eyebrow">Professional Experience</div><h2>Internship</h2></div>
+    <div class="card">
+      <div class="tag">6 weeks · Remote</div><h3>Generative AI & Cloud Computing Intern</h3>
+      <p><strong>BharatCares (CSRBOX Group)</strong> · In association with AICTE and IBM SkillsBuild<br/>22 June 2026 – 31 July 2026</p>
+      <ul><li>Co-developed an AI interview preparation platform using the Gemini API to generate role-specific questions and provide feedback on candidate answers.</li><li>Presented the team's five-step interview flow and explained how React, Node.js and MongoDB handled candidate responses and feedback.</li></ul>
+    </div>
+  </div></section>
 
-    <section class="py-24 px-6 max-w-7xl mx-auto">
-        <h2 class="text-4xl font-bold mb-16 text-center"><span class="border-b-4 border-blue-500 pb-2">Innovation & Analytics Lab</span></h2>
-        
-        <div class="space-y-20">
-            <div class="flex flex-col md:flex-row gap-10 items-center bg-gray-900/50 p-8 rounded-3xl border border-gray-800 card-hover">
-                <div class="md:w-1/2">
-                    <h3 class="text-3xl font-bold text-blue-400 mb-4">Customer Churn Prediction (CCP)</h3>
-                    <ul class="space-y-3 text-gray-300 mb-6">
-                        <li><i class="fas fa-check-circle text-blue-500 mr-2"></i> Processed 10k records using <b>NumPy</b> & <b>Pandas</b>.</li>
-                        <li><i class="fas fa-check-circle text-blue-500 mr-2"></i> Visualized insights with <b>Seaborn</b> & <b>Matplotlib</b>.</li>
-                        <li><i class="fas fa-check-circle text-blue-500 mr-2"></i> Built predictive models for business retention.</li>
-                    </ul>
-                    <a href="https://github.com/princev18/Churn-Modelling-Dataset" target="_blank" class="text-blue-500 font-bold hover:underline">View Repository →</a>
-                </div>
-                <div class="md:w-1/2 rounded-2xl overflow-hidden border border-gray-700">
-                    <img src="ccp.jpeg" alt="Churn Visualization" class="w-full h-64 object-cover" onerror="this.src='https://via.placeholder.com/600x400/111827/FFFFFF?text=CCP+Visualization'">
-                </div>
-            </div>
+  <section id="projects"><div class="wrap">
+    <div class="sectionhead"><div class="eyebrow">Selected Work</div><h2>Projects & Analytics</h2><p>Business questions, data analysis and dashboard-driven insights.</p></div>
+    <div class="grid">
+      <article class="card"><div><span class="tag">MySQL</span><span class="tag">Power BI</span></div><h3>E-commerce Sales & Customer Analysis</h3>
+        <ul><li>Joined four tables to calculate revenue and gross profit by category after discounts, excluding undelivered orders.</li><li>Used CASE to group customers into three spending tiers and a CTE with LAG() to measure monthly sales growth.</li><li>Built a Power BI dashboard with order-status and payment-method filters.</li></ul>
+        <p><strong>Key insight:</strong> Among delivered orders paid via UPI, electronics generated more revenue than clothing and books combined.</p>
+        <a class="cardlink" href="https://github.com/princev18?tab=repositories" target="_blank" rel="noopener">Find code in my GitHub repositories ↗</a>
+      </article>
+      <article class="card"><div><span class="tag">Python</span><span class="tag">LightGBM</span><span class="tag">Streamlit</span></div><h3>PulseCare AI — Hospital Readmission Analysis</h3>
+        <ul><li>Filtered 101,766 hospital encounters to one visit per patient, retaining 69,973 records.</li><li>Created features for prior visits, chronic conditions and medication use.</li><li>Predicted 30-day readmission risk with LightGBM (test ROC-AUC: 0.6512).</li></ul>
+        <p><strong>Model evaluation:</strong> Raising the decision threshold from 0.50 to 0.51 lowered simulated misclassification costs by $37,600 across 13,995 test cases.</p>
+        <a class="cardlink" href="https://github.com/princev18?tab=repositories" target="_blank" rel="noopener">Find code in my GitHub repositories ↗</a>
+      </article>
+      <article class="card"><div><span class="tag">Excel</span><span class="tag">PivotTables</span><span class="tag">VBA</span></div><h3>Regional Sales & Target Tracking</h3>
+        <ul><li>Built a dashboard to track sales and target attainment across eight cities.</li><li>Linked checkboxes to VBA macros so users could choose which PivotTables responded to the city filter.</li></ul>
+        <p><strong>Key insight:</strong> In the Mumbai view, the top sales representative reached 68.4% of target.</p>
+        <a class="cardlink" href="https://github.com/princev18?tab=repositories" target="_blank" rel="noopener">Find code in my GitHub repositories ↗</a>
+      </article>
+      <article class="card"><div><span class="tag">Python</span><span class="tag">Power BI</span><span class="tag">DAX</span></div><h3>Netflix Viewer Segmentation</h3>
+        <ul><li>Generated 25,000 simulated viewing sessions in Python and used K-means to group viewers by engagement.</li><li>Built a three-page Power BI report comparing watch time by plan, device usage by segment and trends over time.</li></ul>
+        <p><strong>Key insight:</strong> In the German sample, 63.8% of viewers fell into the low-engagement group.</p>
+        <a class="cardlink" href="https://github.com/princev18?tab=repositories" target="_blank" rel="noopener">Find code in my GitHub repositories ↗</a>
+      </article>
+    </div>
+    <p style="color:var(--muted);font-size:13px;margin-top:15px">Note: Project buttons currently open your GitHub repositories page because the individual repository URLs were not included in the resume. Replace each link with its exact repository URL when confirmed.</p>
+  </div></section>
 
-            <div class="flex flex-col md:flex-row-reverse gap-10 items-center bg-gray-900/50 p-8 rounded-3xl border border-gray-800 card-hover">
-                <div class="md:w-1/2">
-                    <h3 class="text-3xl font-bold text-purple-400 mb-4">Insurance Cost Prediction</h3>
-                    <ul class="space-y-3 text-gray-300 mb-6">
-                        <li><i class="fas fa-check-circle text-purple-500 mr-2"></i> Regression analysis for premium forecasting.</li>
-                        <li><i class="fas fa-check-circle text-purple-500 mr-2"></i> Tech: Scikit-Learn, <b>PowerBI</b> logic, Data Scaling.</li>
-                        <li><i class="fas fa-check-circle text-purple-500 mr-2"></i> Accuracy: 86% on test datasets.</li>
-                    </ul>
-                    <a href="https://github.com/princev18/Medical-Cost-Prediction" target="_blank" class="text-purple-500 font-bold hover:underline">View Repository →</a>
-                </div>
-                <div class="md:w-1/2 rounded-2xl overflow-hidden border border-gray-700">
-                    <img src="icp.jpeg" alt="Insurance Analytics" class="w-full h-64 object-cover" onerror="this.src='https://via.placeholder.com/600x400/111827/FFFFFF?text=Insurance+Analytics'">
-                </div>
-            </div>
-        </div>
-    </section>
+  <section id="skills"><div class="wrap">
+    <div class="sectionhead"><div class="eyebrow">Toolkit</div><h2>Technical Skills</h2></div>
+    <div class="skills">
+      <div class="skill"><h3>SQL & Databases</h3><p>MySQL, multi-table joins, aggregations, CASE expressions, CTEs, window functions (LAG)</p></div>
+      <div class="skill"><h3>Business Intelligence</h3><p>Power BI, DAX, Power Query, star schema modeling, KPI dashboards</p></div>
+      <div class="skill"><h3>Excel</h3><p>PivotTables, slicers, XLOOKUP, SUMIFS, charts, VBA macros</p></div>
+      <div class="skill"><h3>Python</h3><p>pandas, NumPy, Matplotlib, scikit-learn, LightGBM, Streamlit</p></div>
+      <div class="skill"><h3>Data Analysis</h3><p>Data cleaning, exploratory data analysis (EDA), trend analysis, customer segmentation</p></div>
+      <div class="skill"><h3>Workflow</h3><p>Business problem solving, reporting, insight communication and dashboard presentation</p></div>
+    </div>
+  </div></section>
 
-    <section class="py-24 bg-[#0d1117] border-t border-gray-800">
-        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16">
-            <div>
-                <h2 class="text-3xl font-bold mb-8 text-blue-400"><i class="fas fa-graduation-cap mr-4"></i>Academic Journey</h2>
-                <div class="border-l-2 border-blue-500 pl-6 space-y-8">
-                    <div>
-                        <h4 class="text-xl font-bold">B.Tech - CS (Data Science)</h4>
-                        <p class="text-gray-400">JSS Academy of Technical Education, Noida</p>
-                    </div>
-                    <div>
-                        <h4 class="text-xl font-bold">Diploma in IT (Lateral Entry)</h4>
-                        <p class="text-gray-400 uppercase">MG Polytechnic Hathras, Uttar Pradesh</p>
-                    </div>
-                </div>
-            </div>
-            <div>
-                <h2 class="text-3xl font-bold mb-8 text-purple-400"><i class="fas fa-tools mr-4"></i>Skill Set</h2>
-                <div class="flex flex-wrap gap-4">
-                    <span class="bg-gray-800 px-4 py-2 rounded-lg border border-gray-700">Python</span>
-                    <span class="bg-gray-800 px-4 py-2 rounded-lg border border-gray-700">Machine Learning</span>
-                    <span class="bg-gray-800 px-4 py-2 rounded-lg border border-gray-700">PowerBI</span>
-                    <span class="bg-gray-800 px-4 py-2 rounded-lg border border-gray-700">NumPy & Pandas</span>
-                    <span class="bg-gray-800 px-4 py-2 rounded-lg border border-gray-700">DSA (100+ Solved)</span>
-                </div>
-            </div>
-        </div>
-    </section>
+  <section id="education"><div class="wrap">
+    <div class="sectionhead"><div class="eyebrow">Academic Background</div><h2>Education & Certification</h2></div>
+    <div class="edu">
+      <div class="card"><h3>B.Tech — Computer Science & Engineering (Data Science)</h3><p>JSS Academy of Technical Education, Noida<br/>2024 – 2027 (Expected)</p><p><strong>SGPA: 8.19/10</strong></p></div>
+      <div class="card"><h3>Simplilearn</h3><p>Certifications listed on resume:</p><p><strong>Data Analytics · Machine Learning</strong></p></div>
+    </div>
+  </div></section>
 
-    <footer class="py-20 text-center bg-black">
-        <p class="text-gray-500 mb-4">© 2026 Prince Kumar Varshney | JSS Noida</p>
-        <p class="text-xl font-mono text-blue-500">+91 6395881633</p>
-    </footer>
-
+  <section id="contact"><div class="wrap">
+    <div class="sectionhead"><div class="eyebrow">Let's Connect</div><h2>Contact</h2><p>Open to Data Analyst internships and entry-level opportunities.</p></div>
+    <div class="actions">
+      <a class="btn primary" href="mailto:varshneyprince880@gmail.com">varshneyprince880@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/prince-varshney-2a100b2a3/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="https://github.com/princev18" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div></section>
+</main>
+<footer class="footer"><div class="wrap footerin"><span>© 2026 Prince Kumar Varshney</span><span>Built with HTML & CSS · Hosted on GitHub Pages</span></div></footer>
 </body>
-
 </html>
-
-
